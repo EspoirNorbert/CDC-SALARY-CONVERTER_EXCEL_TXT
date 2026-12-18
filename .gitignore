@@ -17,5 +17,3 @@ venv/
 # Fichiers de données sensibles (Excel / TXT de salaires)
 *.xlsx
 *.xls
-*.txt
-requirements.txt
