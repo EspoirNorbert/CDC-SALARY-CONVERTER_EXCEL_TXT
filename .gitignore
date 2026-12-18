@@ -1,0 +1,21 @@
+# Fichiers compilés PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Logs de l'application
+logs/
+*.log
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Fichiers de données sensibles (Excel / TXT de salaires)
+*.xlsx
+*.xls
+*.txt
+!requirements.txt
