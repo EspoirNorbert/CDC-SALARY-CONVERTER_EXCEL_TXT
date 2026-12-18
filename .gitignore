@@ -18,4 +18,4 @@ venv/
 *.xlsx
 *.xls
 *.txt
-!requirements.txt
+requirements.txt
